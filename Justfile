@@ -2,7 +2,7 @@ export IMAGE_NAME := env("IMAGE_NAME", "ice-river")
 export DEFAULT_TAG := env("DEFAULT_TAG", "stable")
 export PODMAN := env("PODMAN", "podman")
 export REPO_ORG := env("GITHUB_REPOSITORY_OWNER", "projectbluefin")
-export bib_image := env("BIB_IMAGE", "quay.io/centos-bootc/bootc-image-builder:latest@sha256:851523884a476a8131415c07084bd73d8d7d9ed084e3d3faf210feda59b64332")
+export bib_image := env("BIB_IMAGE", "quay.io/centos-bootc/bootc-image-builder:latest@sha256:8561f78ba36b2e91730aa26816a6a8d7c7fd4e8594cfaa994c48dfc1080d8788")
 
 alias build-vm := build-qcow2
 alias rebuild-vm := rebuild-qcow2
